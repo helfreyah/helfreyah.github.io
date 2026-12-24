@@ -11,15 +11,11 @@ permalink: /about/
 
 ## Blog
 
-- Malware world
-- Development
 - Application Security
-- About Security Operation Center
-- Comments about security and other stuff ( Include revolt )
+- Vulnerability Research
 
 
 ## Contact
 
 - Github: thereyahc
-- Twiter: thereyahc
 - Mail: glrahmtt@gmail.com
