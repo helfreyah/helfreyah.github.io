@@ -17,7 +17,7 @@ Let's see the results.
 
 I developed an app called **HelfReview** with Claude to follow pull requests, commits and vulnerabilities. As you can see below, it has a dashboard.
 
-![](/images/d1.png)
+[![](/images/d1.png)](/images/d1.png)
 
 
 ## AI Models
