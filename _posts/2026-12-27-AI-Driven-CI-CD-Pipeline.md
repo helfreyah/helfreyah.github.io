@@ -17,7 +17,7 @@ Let's see the results.
 
 I developed an app called **HelfReview** with Claude to follow pull requests, commits and vulnerabilities. As you can see below, it has a dashboard.
 
-[![](/images/d1.png)](/images/d1.png)
+![](/images/d1.png)
 
 
 ## AI Models
@@ -103,4 +103,18 @@ AI-driven tools do not replace a security engineer's review, tests or scanners. 
 Think of it as a reviewer that is always available, reads every change, and leaves the final decision to you.
 
 Project : [Github](https://github.com/thereyahc/HelfReview)
+
+
+<style>
+  img[src*="/images/"] {
+    transition: transform .2s ease;
+    cursor: zoom-in;
+  }
+  img[src*="/images/"]:hover {
+    transform: scale(1.6);
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, .5);
+  }
+</style>
 
