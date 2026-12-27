@@ -102,7 +102,5 @@ AI-driven tools do not replace a security engineer's review, tests or scanners. 
 
 Think of it as a reviewer that is always available, reads every change, and leaves the final decision to you.
 
-I will publish this project on GitHub, but first I have to make some improvements and test the AI consensus. That is actually the most important part.
-
 Project : [Github](https://github.com/thereyahc/HelfReview)
 
